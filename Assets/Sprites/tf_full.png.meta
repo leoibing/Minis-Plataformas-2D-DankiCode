@@ -1,0 +1,3247 @@
+fileFormatVersion: 2
+guid: 5dc8836678a2dd949b31656b9378816f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7523298017045916013
+    second: tf_full_0
+  - first:
+      213: -7295133665827513414
+    second: tf_full_1
+  - first:
+      213: -5549695450136105443
+    second: tf_full_2
+  - first:
+      213: -7996512963761611429
+    second: tf_full_3
+  - first:
+      213: -9120721530042179087
+    second: tf_full_4
+  - first:
+      213: -3705178015451883124
+    second: tf_full_5
+  - first:
+      213: -8882419226681848802
+    second: tf_full_6
+  - first:
+      213: 3199870212280512306
+    second: tf_full_7
+  - first:
+      213: 1707637807960961391
+    second: tf_full_8
+  - first:
+      213: 6793204160544540060
+    second: tf_full_9
+  - first:
+      213: 5573442334906241860
+    second: tf_full_10
+  - first:
+      213: 4442747735853889895
+    second: tf_full_11
+  - first:
+      213: -8544996625022911296
+    second: tf_full_12
+  - first:
+      213: -2669412784286894721
+    second: tf_full_13
+  - first:
+      213: -6742837099704780703
+    second: tf_full_14
+  - first:
+      213: 8916070610723387829
+    second: tf_full_15
+  - first:
+      213: -3717474630636554621
+    second: tf_full_16
+  - first:
+      213: -7768013820121341569
+    second: tf_full_17
+  - first:
+      213: -5736201309677000094
+    second: tf_full_18
+  - first:
+      213: -6802733783824101907
+    second: tf_full_19
+  - first:
+      213: 5091858310524257837
+    second: tf_full_20
+  - first:
+      213: 4829475833333221163
+    second: tf_full_21
+  - first:
+      213: -4496217221240694852
+    second: tf_full_22
+  - first:
+      213: 621474128210944054
+    second: tf_full_23
+  - first:
+      213: 4150920529794769182
+    second: tf_full_24
+  - first:
+      213: -8173000308121154776
+    second: tf_full_25
+  - first:
+      213: 9092619462170375579
+    second: tf_full_26
+  - first:
+      213: -92078506654754166
+    second: tf_full_27
+  - first:
+      213: -283757340545174430
+    second: tf_full_28
+  - first:
+      213: 7329099119385517957
+    second: tf_full_29
+  - first:
+      213: 4671602304129442211
+    second: tf_full_30
+  - first:
+      213: 4269787406667804907
+    second: tf_full_31
+  - first:
+      213: -8534534414154461188
+    second: tf_full_32
+  - first:
+      213: 4454934737929320254
+    second: tf_full_33
+  - first:
+      213: 3799394246060924991
+    second: tf_full_34
+  - first:
+      213: -2417585317573344153
+    second: tf_full_35
+  - first:
+      213: 4228902217522827690
+    second: tf_full_36
+  - first:
+      213: 2591279948179050682
+    second: tf_full_37
+  - first:
+      213: -8713249803297650716
+    second: tf_full_38
+  - first:
+      213: 8382703472411601629
+    second: tf_full_39
+  - first:
+      213: -4421651984569667093
+    second: tf_full_40
+  - first:
+      213: 7925282941141232142
+    second: tf_full_41
+  - first:
+      213: 4687216218667943032
+    second: tf_full_42
+  - first:
+      213: 8592900713243500295
+    second: tf_full_43
+  - first:
+      213: 6036869973330070018
+    second: tf_full_44
+  - first:
+      213: 1616582402480143789
+    second: tf_full_45
+  - first:
+      213: 3989343345893307899
+    second: tf_full_46
+  - first:
+      213: 1944790323714053945
+    second: tf_full_47
+  - first:
+      213: 2940185703109819118
+    second: tf_full_48
+  - first:
+      213: 2413123517933657177
+    second: tf_full_49
+  - first:
+      213: -6179428130182825988
+    second: tf_full_50
+  - first:
+      213: -5511116101829757388
+    second: tf_full_51
+  - first:
+      213: -7382794203521787999
+    second: tf_full_52
+  - first:
+      213: 230034617633265083
+    second: tf_full_53
+  - first:
+      213: -8365432722580337280
+    second: tf_full_54
+  - first:
+      213: -6523191272264870565
+    second: tf_full_55
+  - first:
+      213: 366644738059155767
+    second: tf_full_56
+  - first:
+      213: -4849333058005365037
+    second: tf_full_57
+  - first:
+      213: 8354108726227491599
+    second: tf_full_58
+  - first:
+      213: 734893517324957408
+    second: tf_full_59
+  - first:
+      213: 7812617905121561650
+    second: tf_full_60
+  - first:
+      213: 3880314601605713469
+    second: tf_full_61
+  - first:
+      213: 4655548144701629654
+    second: tf_full_62
+  - first:
+      213: -3804322004384491644
+    second: tf_full_63
+  - first:
+      213: 3032686889440619094
+    second: tf_full_64
+  - first:
+      213: -6284643476134321554
+    second: tf_full_65
+  - first:
+      213: -7301472100211020247
+    second: tf_full_66
+  - first:
+      213: -5648795420178234997
+    second: tf_full_67
+  - first:
+      213: 4031112267645658498
+    second: tf_full_68
+  - first:
+      213: 8246330865232193586
+    second: tf_full_69
+  - first:
+      213: 6787452959848324098
+    second: tf_full_70
+  - first:
+      213: -3252086420939555410
+    second: tf_full_71
+  - first:
+      213: 3836442977937584205
+    second: tf_full_72
+  - first:
+      213: -4987792826429407630
+    second: tf_full_73
+  - first:
+      213: 4105154541001238412
+    second: tf_full_74
+  - first:
+      213: 8938832821656635910
+    second: tf_full_75
+  - first:
+      213: -3923448683937063195
+    second: tf_full_76
+  - first:
+      213: 4128493298460194533
+    second: tf_full_77
+  - first:
+      213: 37994216056973126
+    second: tf_full_78
+  - first:
+      213: 2510014485104806847
+    second: tf_full_79
+  - first:
+      213: 8313508291180714911
+    second: tf_full_80
+  - first:
+      213: 3141037042569328814
+    second: tf_full_81
+  - first:
+      213: 2599351934566970335
+    second: tf_full_82
+  - first:
+      213: -5927036480524845971
+    second: tf_full_83
+  - first:
+      213: -2530550344209565632
+    second: tf_full_84
+  - first:
+      213: 4428236871348736765
+    second: tf_full_85
+  - first:
+      213: -1232511558796508875
+    second: tf_full_86
+  - first:
+      213: 5366659820122803535
+    second: tf_full_87
+  - first:
+      213: -1508682349136882663
+    second: tf_full_88
+  - first:
+      213: 8349880701264753002
+    second: tf_full_89
+  - first:
+      213: 3979498122396992051
+    second: tf_full_90
+  - first:
+      213: 7510342958426425865
+    second: tf_full_91
+  - first:
+      213: -3981310300703498134
+    second: tf_full_92
+  - first:
+      213: -5182838981833509206
+    second: tf_full_93
+  - first:
+      213: 4826550684517555965
+    second: tf_full_94
+  - first:
+      213: 1429398789548834679
+    second: tf_full_95
+  - first:
+      213: -2444853375472308752
+    second: tf_full_96
+  - first:
+      213: -1161760436056732099
+    second: tf_full_97
+  - first:
+      213: 3673431366228838773
+    second: tf_full_98
+  - first:
+      213: -6283854338058544020
+    second: tf_full_99
+  - first:
+      213: -8373598269421802253
+    second: tf_full_100
+  - first:
+      213: -5306230678004395243
+    second: tf_full_101
+  - first:
+      213: 1452668717314398648
+    second: tf_full_102
+  - first:
+      213: 3585286439508970236
+    second: tf_full_103
+  - first:
+      213: 5821809929646525387
+    second: tf_full_104
+  - first:
+      213: -8232744206342332943
+    second: tf_full_105
+  - first:
+      213: -4858133095996573157
+    second: tf_full_106
+  - first:
+      213: -8845881507350201827
+    second: tf_full_107
+  - first:
+      213: 2725717643690894203
+    second: tf_full_108
+  - first:
+      213: -4098794596413582836
+    second: tf_full_109
+  - first:
+      213: -1850601485445241512
+    second: tf_full_110
+  - first:
+      213: 6467503278773908322
+    second: tf_full_111
+  - first:
+      213: -6778266780162355926
+    second: tf_full_112
+  - first:
+      213: -3855216416894411347
+    second: tf_full_113
+  - first:
+      213: -947044599146982428
+    second: tf_full_114
+  - first:
+      213: 7704045597884937454
+    second: tf_full_115
+  - first:
+      213: -5004750399395497751
+    second: tf_full_116
+  - first:
+      213: -2559680500912511690
+    second: tf_full_117
+  - first:
+      213: -2060124826633131747
+    second: tf_full_118
+  - first:
+      213: 423914521045965738
+    second: tf_full_119
+  - first:
+      213: 4352116309577662527
+    second: tf_full_120
+  - first:
+      213: -4184188388307365136
+    second: tf_full_121
+  - first:
+      213: -3141146752479178654
+    second: tf_full_122
+  - first:
+      213: -413355898608700029
+    second: tf_full_123
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 0
+    wrapV: 0
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tf_full_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 704
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 396d39a4050e79790800000000000000
+      internalID: -7523298017045916013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 704
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abb9b5b059a72ca90800000000000000
+      internalID: -7295133665827513414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_2
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 704
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1e290344658bf2b0800000000000000
+      internalID: -5549695450136105443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_3
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 704
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5dde29a3dda60190800000000000000
+      internalID: -7996512963761611429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 704
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f124929710bc6180800000000000000
+      internalID: -9120721530042179087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_5
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 704
+        width: 28
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89576fc930949cc0800000000000000
+      internalID: -3705178015451883124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_6
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 704
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1c478f36ce4bb480800000000000000
+      internalID: -8882419226681848802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_7
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 704
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23f65522109386c20800000000000000
+      internalID: 3199870212280512306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_8
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 656
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f613a84f98fb2b710800000000000000
+      internalID: 1707637807960961391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_9
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 657
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9586fb213f464e50800000000000000
+      internalID: 6793204160544540060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 656
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 443d5343648d85d40800000000000000
+      internalID: 5573442334906241860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_11
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 657
+        width: 26
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769fd3ee68fc7ad30800000000000000
+      internalID: 4442747735853889895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 610
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ccf896c7d21a6980800000000000000
+      internalID: -8544996625022911296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 610
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7571b1473754fad0800000000000000
+      internalID: -2669412784286894721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_14
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 608
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16875c50261ac62a0800000000000000
+      internalID: -6742837099704780703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_15
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 610
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b9b7782bfe3cbb70800000000000000
+      internalID: 8916070610723387829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_16
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 609
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 386b16bf480e86cc0800000000000000
+      internalID: -3717474630636554621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_17
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 608
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f71a7595698723490800000000000000
+      internalID: -7768013820121341569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_18
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 610
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26a6290fc4be460b0800000000000000
+      internalID: -5736201309677000094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_19
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 610
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ded8d918aa5d791a0800000000000000
+      internalID: -6802733783824101907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_20
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 608
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d264b65d72ae9a640800000000000000
+      internalID: 5091858310524257837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_21
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 610
+        width: 29
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b270929ceaeb50340800000000000000
+      internalID: 4829475833333221163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_22
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 609
+        width: 31
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cb754fe524a3a91c0800000000000000
+      internalID: -4496217221240694852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_23
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 608
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 630eb194d6bef9800800000000000000
+      internalID: 621474128210944054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 560
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e112b45ba380b9930800000000000000
+      internalID: 4150920529794769182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_25
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 560
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82bc74da58ba39e80800000000000000
+      internalID: -8173000308121154776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_26
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 560
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b95f770e9397f2e70800000000000000
+      internalID: 9092619462170375579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_27
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 560
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8a1567061fd8bef0800000000000000
+      internalID: -92078506654754166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_28
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 560
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2643562c334ef0cf0800000000000000
+      internalID: -283757340545174430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_29
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 560
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58f1a9e51d036b560800000000000000
+      internalID: 7329099119385517957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_30
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 560
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3a1288d5b8dd4d040800000000000000
+      internalID: 4671602304129442211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_31
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 560
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be0fed82605514b30800000000000000
+      internalID: 4269787406667804907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_32
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 512
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cff0af01b2e3f8980800000000000000
+      internalID: -8534534414154461188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_33
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 513
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3733d77a8b13dd30800000000000000
+      internalID: 4454934737929320254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_34
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 512
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f30ef1ecfe82ab430800000000000000
+      internalID: 3799394246060924991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_35
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 513
+        width: 28
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 76447db66f2037ed0800000000000000
+      internalID: -2417585317573344153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_36
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 466
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa15f41492410ba30800000000000000
+      internalID: 4228902217522827690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 466
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab01ec8326316f320800000000000000
+      internalID: 2591279948179050682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_38
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 464
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e7833bf771541780800000000000000
+      internalID: -8713249803297650716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_39
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 466
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddae68a0568555470800000000000000
+      internalID: 8382703472411601629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_40
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 465
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be1f25b62f223a2c0800000000000000
+      internalID: -4421651984569667093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_41
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 464
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0aaf2358d24cfd60800000000000000
+      internalID: 7925282941141232142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_42
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 466
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 874072321565c0140800000000000000
+      internalID: 4687216218667943032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_43
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 466
+        width: 35
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 70f541bebad104770800000000000000
+      internalID: 8592900713243500295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_44
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 464
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20a8f8b814547c350800000000000000
+      internalID: 6036869973330070018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_45
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 466
+        width: 32
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dadf9f941214f6610800000000000000
+      internalID: 1616582402480143789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_46
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 465
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bf5f90bf2aefc5730800000000000000
+      internalID: 3989343345893307899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_47
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 464
+        width: 32
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 937d797de784dfa10800000000000000
+      internalID: 1944790323714053945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_48
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 416
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeafa87b153adc820800000000000000
+      internalID: 2940185703109819118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_49
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 416
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95c9395ed032d7120800000000000000
+      internalID: 2413123517933657177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_50
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 416
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf775690bd24e3aa0800000000000000
+      internalID: -6179428130182825988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_51
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 416
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4367082ca159483b0800000000000000
+      internalID: -5511116101829757388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_52
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 416
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a75541a9cb0b8990800000000000000
+      internalID: -7382794203521787999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_53
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 416
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb5d216144f313300800000000000000
+      internalID: 230034617633265083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_54
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 416
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08d8b22c24308eb80800000000000000
+      internalID: -8365432722580337280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_55
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 416
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5559b66918f875a0800000000000000
+      internalID: -6523191272264870565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_56
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 370
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73938ca5275961500800000000000000
+      internalID: 366644738059155767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_57
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 371
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3de0800d645b3bcb0800000000000000
+      internalID: -4849333058005365037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_58
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 370
+        width: 27
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0bd7c1ef91cfe370800000000000000
+      internalID: 8354108726227491599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_59
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 371
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e634e7a2cdd23a00800000000000000
+      internalID: 734893517324957408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_60
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 322
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23c80a8779efb6c60800000000000000
+      internalID: 7812617905121561650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 322
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e48754295a9d530800000000000000
+      internalID: 3880314601605713469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_62
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 320
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d46ba71f54db9040800000000000000
+      internalID: 4655548144701629654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_63
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 322
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 487d57d0b45543bc0800000000000000
+      internalID: -3804322004384491644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_64
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 321
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65aa71878a4461a20800000000000000
+      internalID: 3032686889440619094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_65
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 320
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e62a9015e0678c8a0800000000000000
+      internalID: -6284643476134321554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_66
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 322
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e2f794fc5fbaa90800000000000000
+      internalID: -7301472100211020247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_67
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 322
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b814c637e727b91b0800000000000000
+      internalID: -5648795420178234997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_68
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 320
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2852dbaef3361f730800000000000000
+      internalID: 4031112267645658498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_69
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 322
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 23821822b3ad07270800000000000000
+      internalID: 8246330865232193586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_70
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 321
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20cde696180e13e50800000000000000
+      internalID: 6787452959848324098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_71
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 320
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eadb60561a44ed2d0800000000000000
+      internalID: -3252086420939555410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_72
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 272
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d40f205ef88cd3530800000000000000
+      internalID: 3836442977937584205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_73
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 272
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27efe6fc9dcc7cab0800000000000000
+      internalID: -4987792826429407630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_74
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 272
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c87e5741e4078f830800000000000000
+      internalID: 4105154541001238412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_75
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 272
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60a4271671d1d0c70800000000000000
+      internalID: 8938832821656635910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_76
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 272
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5ee1573953c1d89c0800000000000000
+      internalID: -3923448683937063195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_77
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 272
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e6fc4008ca5b4930800000000000000
+      internalID: 4128493298460194533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_78
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 272
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6476897c98bf68000800000000000000
+      internalID: 37994216056973126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_79
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 272
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fbbc1c520ec55d220800000000000000
+      internalID: 2510014485104806847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_80
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 226
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9b57157eb38f5370800000000000000
+      internalID: 8313508291180714911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_81
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 227
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea830bc5c84379b20800000000000000
+      internalID: 3141037042569328814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_82
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 226
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd3b61200d0c21420800000000000000
+      internalID: 2599351934566970335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_83
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 227
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6cf88749bfeebda0800000000000000
+      internalID: -5927036480524845971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_84
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 178
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 048752f8edda1ecd0800000000000000
+      internalID: -2530550344209565632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_85
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 178
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df2570209f1447d30800000000000000
+      internalID: 4428236871348736765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_86
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 176
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5310f54744d35eee0800000000000000
+      internalID: -1232511558796508875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_87
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 178
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4d08c03ca43a7a40800000000000000
+      internalID: 5366659820122803535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_88
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 177
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9145bc49565101be0800000000000000
+      internalID: -1508682349136882663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_89
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 176
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6176cb124cb0e370800000000000000
+      internalID: 8349880701264753002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_90
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 178
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3328ec145740a3730800000000000000
+      internalID: 3979498122396992051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_91
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 178
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 90a0d5211291a3860800000000000000
+      internalID: 7510342958426425865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_92
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 176
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60e6f9106b8fb8c0800000000000000
+      internalID: -3981310300703498134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_93
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 178
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa634c7e76bd218b0800000000000000
+      internalID: -5182838981833509206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_94
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 177
+        width: 31
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dfe5611864a5bf240800000000000000
+      internalID: 4826550684517555965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_95
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 176
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 77f7e6530ae36d310800000000000000
+      internalID: 1429398789548834679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_96
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 128
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fdee03fec2221ed0800000000000000
+      internalID: -2444853375472308752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_97
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 128
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d3e4cb6e90990efe0800000000000000
+      internalID: -1161760436056732099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_98
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 128
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 57909da6d56aaf230800000000000000
+      internalID: 3673431366228838773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_99
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 128
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c19b7d5c34bc8a0800000000000000
+      internalID: -6283854338058544020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_100
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 128
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fca94b3db00bcb80800000000000000
+      internalID: -8373598269421802253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_101
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 128
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 513944ddf4b7c56b0800000000000000
+      internalID: -5306230678004395243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_102
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 128
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b9d8d7708ae82410800000000000000
+      internalID: 1452668717314398648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_103
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 128
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cfa05f4650f71c130800000000000000
+      internalID: 3585286439508970236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_104
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 81
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bcb4c6629493bc050800000000000000
+      internalID: 5821809929646525387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_105
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 82
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1fd5f4663ca6fbd80800000000000000
+      internalID: -8232744206342332943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_106
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 81
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b1a3e8d40b1749cb0800000000000000
+      internalID: -4858133095996573157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_107
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 82
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1ab135f2ad1d3580800000000000000
+      internalID: -8845881507350201827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_108
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 34
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73e53661c1b3d520800000000000000
+      internalID: 2725717643690894203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_109
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 34
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c025a79e7082e17c0800000000000000
+      internalID: -4098794596413582836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_110
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 32
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 855e93ff0c75156e0800000000000000
+      internalID: -1850601485445241512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_111
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 34
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2633efa37ff21c950800000000000000
+      internalID: 6467503278773908322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_112
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 33
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2d8797b642cee1a0800000000000000
+      internalID: -6778266780162355926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_113
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 32
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dad11ca38158f7ac0800000000000000
+      internalID: -3855216416894411347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_114
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 34
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e3546964fb6bd2f0800000000000000
+      internalID: -947044599146982428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_115
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 34
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee4f75b47a44aea60800000000000000
+      internalID: 7704045597884937454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_116
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 32
+        width: 29
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8798e270e8b8ab0800000000000000
+      internalID: -5004750399395497751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_117
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 34
+        width: 27
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 635ad9c65203a7cd0800000000000000
+      internalID: -2559680500912511690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_118
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 33
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d19a19b9267f863e0800000000000000
+      internalID: -2060124826633131747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_119
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 32
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aab131ac20c02e500800000000000000
+      internalID: 423914521045965738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_120
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 16
+        width: 64
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f308f8d99b2d56c30800000000000000
+      internalID: 4352116309577662527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_121
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 6
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f210a164d6cee5c0800000000000000
+      internalID: -4184188388307365136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_122
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 8
+        width: 36
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2605b1fcba76864d0800000000000000
+      internalID: -3141146752479178654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tf_full_123
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 0
+        width: 84
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 385bd911007734af0800000000000000
+      internalID: -413355898608700029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      tf_full_97: -1161760436056732099
+      tf_full_42: 4687216218667943032
+      tf_full_84: -2530550344209565632
+      tf_full_73: -4987792826429407630
+      tf_full_120: 4352116309577662527
+      tf_full_21: 4829475833333221163
+      tf_full_65: -6284643476134321554
+      tf_full_103: 3585286439508970236
+      tf_full_40: -4421651984569667093
+      tf_full_18: -5736201309677000094
+      tf_full_49: 2413123517933657177
+      tf_full_53: 230034617633265083
+      tf_full_55: -6523191272264870565
+      tf_full_92: -3981310300703498134
+      tf_full_83: -5927036480524845971
+      tf_full_110: -1850601485445241512
+      tf_full_101: -5306230678004395243
+      tf_full_46: 3989343345893307899
+      tf_full_22: -4496217221240694852
+      tf_full_80: 8313508291180714911
+      tf_full_37: 2591279948179050682
+      tf_full_38: -8713249803297650716
+      tf_full_43: 8592900713243500295
+      tf_full_102: 1452668717314398648
+      tf_full_3: -7996512963761611429
+      tf_full_32: -8534534414154461188
+      tf_full_116: -5004750399395497751
+      tf_full_88: -1508682349136882663
+      tf_full_10: 5573442334906241860
+      tf_full_1: -7295133665827513414
+      tf_full_7: 3199870212280512306
+      tf_full_59: 734893517324957408
+      tf_full_19: -6802733783824101907
+      tf_full_74: 4105154541001238412
+      tf_full_90: 3979498122396992051
+      tf_full_113: -3855216416894411347
+      tf_full_17: -7768013820121341569
+      tf_full_121: -4184188388307365136
+      tf_full_117: -2559680500912511690
+      tf_full_13: -2669412784286894721
+      tf_full_77: 4128493298460194533
+      tf_full_34: 3799394246060924991
+      tf_full_76: -3923448683937063195
+      tf_full_99: -6283854338058544020
+      tf_full_95: 1429398789548834679
+      tf_full_48: 2940185703109819118
+      tf_full_52: -7382794203521787999
+      tf_full_8: 1707637807960961391
+      tf_full_9: 6793204160544540060
+      tf_full_12: -8544996625022911296
+      tf_full_45: 1616582402480143789
+      tf_full_62: 4655548144701629654
+      tf_full_111: 6467503278773908322
+      tf_full_51: -5511116101829757388
+      tf_full_57: -4849333058005365037
+      tf_full_6: -8882419226681848802
+      tf_full_56: 366644738059155767
+      tf_full_100: -8373598269421802253
+      tf_full_85: 4428236871348736765
+      tf_full_66: -7301472100211020247
+      tf_full_79: 2510014485104806847
+      tf_full_33: 4454934737929320254
+      tf_full_36: 4228902217522827690
+      tf_full_60: 7812617905121561650
+      tf_full_119: 423914521045965738
+      tf_full_39: 8382703472411601629
+      tf_full_69: 8246330865232193586
+      tf_full_75: 8938832821656635910
+      tf_full_109: -4098794596413582836
+      tf_full_122: -3141146752479178654
+      tf_full_112: -6778266780162355926
+      tf_full_64: 3032686889440619094
+      tf_full_72: 3836442977937584205
+      tf_full_98: 3673431366228838773
+      tf_full_4: -9120721530042179087
+      tf_full_86: -1232511558796508875
+      tf_full_2: -5549695450136105443
+      tf_full_108: 2725717643690894203
+      tf_full_70: 6787452959848324098
+      tf_full_104: 5821809929646525387
+      tf_full_16: -3717474630636554621
+      tf_full_105: -8232744206342332943
+      tf_full_106: -4858133095996573157
+      tf_full_87: 5366659820122803535
+      tf_full_15: 8916070610723387829
+      tf_full_25: -8173000308121154776
+      tf_full_11: 4442747735853889895
+      tf_full_94: 4826550684517555965
+      tf_full_31: 4269787406667804907
+      tf_full_41: 7925282941141232142
+      tf_full_26: 9092619462170375579
+      tf_full_96: -2444853375472308752
+      tf_full_114: -947044599146982428
+      tf_full_44: 6036869973330070018
+      tf_full_115: 7704045597884937454
+      tf_full_68: 4031112267645658498
+      tf_full_5: -3705178015451883124
+      tf_full_27: -92078506654754166
+      tf_full_54: -8365432722580337280
+      tf_full_82: 2599351934566970335
+      tf_full_47: 1944790323714053945
+      tf_full_107: -8845881507350201827
+      tf_full_0: -7523298017045916013
+      tf_full_28: -283757340545174430
+      tf_full_63: -3804322004384491644
+      tf_full_58: 8354108726227491599
+      tf_full_29: 7329099119385517957
+      tf_full_67: -5648795420178234997
+      tf_full_71: -3252086420939555410
+      tf_full_50: -6179428130182825988
+      tf_full_14: -6742837099704780703
+      tf_full_35: -2417585317573344153
+      tf_full_20: 5091858310524257837
+      tf_full_89: 8349880701264753002
+      tf_full_24: 4150920529794769182
+      tf_full_93: -5182838981833509206
+      tf_full_123: -413355898608700029
+      tf_full_30: 4671602304129442211
+      tf_full_61: 3880314601605713469
+      tf_full_118: -2060124826633131747
+      tf_full_81: 3141037042569328814
+      tf_full_91: 7510342958426425865
+      tf_full_23: 621474128210944054
+      tf_full_78: 37994216056973126
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
